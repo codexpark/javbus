@@ -2,7 +2,7 @@ name: 'run'
 
 on:
   schedule:
-    - cron: '45 */12 * * *'
+    - cron: '45 3/8 * * *'
   workflow_dispatch:
 
 jobs:
